@@ -1,0 +1,7 @@
+ENGLISH FOUNDATION STUDIO 5.2 BETA
+- 168 lesson IDs retained; Module 03 (42) and 04 (70) expanded with specialized practice and third listening item.
+- All lessons use en-US TTS when installed; WAV files remain synthetic.
+- No real microphone/audio-quality validation is claimed. Browser permissions and device-specific audio require manual acceptance tests.
+- Grammar corrections and listening questions are drafts pending teacher review.
+- Browser automation attempted in headless Chromium with file:// and localhost; environment returned ERR_BLOCKED_BY_ADMINISTRATOR. Real UI click tests therefore NOT completed.
+- Node --check passed for assets/app.js. Structured audit: 168 unique lesson IDs, 42 grammar expansions, 70 skills expansions, 448 quiz items.

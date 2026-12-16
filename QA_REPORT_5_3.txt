@@ -1,0 +1,6 @@
+English Foundation Studio 5.3 – PILOT
+168 bài hiện có trong dữ liệu; nội dung 03–04 còn là học liệu dự thảo.
+Kiểm thử tự động: xem TEST_RESULTS.txt sau khi chạy.
+Micro: kiểm thử mô phỏng trên trình duyệt; cần thử thiết bị thật và cấp quyền.
+TTS: kiểm tra logic en-US; chất lượng phát âm chưa được thẩm định chuyên môn.
+Bài kiểm tra: không công nhận là đánh giá CEFR chuẩn hóa.
